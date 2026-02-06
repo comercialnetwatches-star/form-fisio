@@ -1,0 +1,5 @@
+{
+  "name": "FormFisio System",
+  "description": "A complete web system for FormFisio clinic including institutional site, patient portal, appointment scheduling, and admin CRM.",
+  "requestFramePermissions": []
+}
